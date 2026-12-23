@@ -1,0 +1,9 @@
+title: Flow Catalogue
+description: See, tag and understand every Flow in your Salesforce org, in one place. Read only. Works with Salesforce.
+theme: minima
+# Only these pages show in the top menu
+header_pages:
+  - privacy.md
+  - support.md
+exclude:
+  - README.md
